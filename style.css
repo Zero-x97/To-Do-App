@@ -1,0 +1,65 @@
+body {
+    font-family: tahoma;
+}
+
+.add-task {
+    width: 800px;
+    margin: auto;
+    background-color: #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.add-task input {
+    width: 80%;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+    font-size: 20px;
+}
+
+.add-task .add-btn {
+    background-color: rgb(255, 95, 37);
+    color: white;
+    height: 50px;
+    padding: 0 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.data {
+    background-color: #eee;
+    width: 800px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.data .task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.delete {
+    cursor: pointer;
+    background-color: rgb(255, 95, 37);
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
